@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b12"><meta name="description" content="NEXORA GAMES — discover your next gaming world.">
+  <title>NEXORA GAMES — Discover Your Next World</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Nexora Games home"><span class="brand-mark">N</span><span>NEXORA<span class="brand-accent">GAMES</span></span></a>
+    <nav class="main-nav"><a class="active" href="#home">Discover</a><a href="#library">Game library</a><a href="#about">About</a></nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    <a class="top-cta" href="#library">Explore games <span>↗</span></a>
+  </header>
+  <main id="home">
+    <section class="hero wrap">
+      <div class="hero-copy"><div class="eyebrow"><span class="live-dot"></span> YOUR NEXT ADVENTURE STARTS HERE</div>
+        <h1>ENTER A WORLD<br>BEYOND <span>PLAY.</span></h1>
+        <p class="hero-sub">Discover legendary titles, explore new worlds and find your next favourite game.</p>
+        <div class="hero-actions"><a class="primary-btn" href="#library">Explore library <span>→</span></a><a class="text-btn" href="#about">About Nexora <span>↗</span></a></div>
+        <div class="hero-stats"><div><strong id="gameCount">64</strong><small>GAMES TO EXPLORE</small></div><i></i><div><strong>PC</strong><small>GAMING DISCOVERY</small></div><i></i><div><strong>∞</strong><small>WORLDS TO DISCOVER</small></div></div>
+      </div>
+      <div class="hero-art" aria-label="Featured game artwork">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-art-label"><span>FEATURED COLLECTION</span><b>THE OPEN WORLD<br>LEGENDS</b><small>Explore. Discover. Play.</small></div>
+        <div class="hero-glow"></div><div class="hero-silhouette">N</div>
+        <div class="art-tag tag-top">NEXORA / 001</div><div class="art-tag tag-bottom">DISCOVER YOUR NEXT WORLD ↗</div>
+      </div>
+    </section>
+    <section class="ticker" aria-label="Nexora highlights"><div class="ticker-track"><span>DISCOVER NEW WORLDS</span><b>✳</b><span>PLAY YOUR WAY</span><b>✳</b><span>THE NEXT LEVEL STARTS HERE</span><b>✳</b><span>DISCOVER NEW WORLDS</span><b>✳</b><span>PLAY YOUR WAY</span><b>✳</b></div></section>
+    <section class="library wrap" id="library">
+      <div class="section-head"><div><div class="eyebrow">THE NEXORA COLLECTION</div><h2>Find your <span>next game.</span></h2><p>Browse the collection and open a game to see its details.</p></div><div class="library-count"><strong id="visibleCount">64</strong><span> TITLES</span></div></div>
+      <div class="toolbar"><label class="searchbox"><span>⌕</span><input id="searchInput" type="search" placeholder="Search games..." autocomplete="off"><kbd>/</kbd></label><div class="filters" id="filters"><button class="filter active" data-filter="All">All games</button><button class="filter" data-filter="Action">Action</button><button class="filter" data-filter="Adventure">Adventure</button><button class="filter" data-filter="Racing">Racing</button><button class="filter" data-filter="Horror">Horror</button><button class="filter" data-filter="Simulation">Simulation</button><button class="filter" data-filter="Strategy">Strategy</button></div><select id="sortSelect" aria-label="Sort games"><option value="az">A–Z</option><option value="za">Z–A</option></select></div>
+      <div class="featured-strip" id="featuredStrip"><div class="strip-title"><span>EDITOR'S PICKS</span><div><button id="prevSlide" aria-label="Previous featured game">←</button><button id="nextSlide" aria-label="Next featured game">→</button></div></div><div class="featured-cards" id="featuredCards"></div></div>
+      <div class="grid-heading"><h3>All games <span id="resultLabel">(64)</span></h3><span class="muted">SELECT A TITLE TO EXPLORE</span></div>
+      <div class="game-grid" id="gameGrid"></div><div class="empty-state" id="emptyState" hidden><div>⌕</div><h3>No games found</h3><p>Try another title or category.</p><button class="text-btn" id="clearSearch">Clear filters →</button></div>
+    </section>
+    <section class="bottom-banner wrap" id="about"><div class="banner-orb"></div><div><div class="eyebrow">WELCOME TO NEXORA</div><h2>YOUR GAME.<br><span>YOUR UNIVERSE.</span></h2><p>Nexora is a game discovery concept built for players who love exploring new experiences.</p></div><a href="#library" class="primary-btn">Browse the library <span>→</span></a></section>
+  </main>
+  <footer class="footer wrap"><a class="brand" href="#home"><span class="brand-mark">N</span><span>NEXORA<span class="brand-accent">GAMES</span></span></a><span>© <span id="year"></span> NEXORA GAMES. All rights reserved.</span><a href="#about">About this project ↑</a></footer>
+  <div class="modal-backdrop" id="gameModal" aria-hidden="true"><article class="game-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" aria-label="Close">×</button><div class="modal-visual" id="modalVisual"><span class="modal-kicker">NEXORA GAME PROFILE</span><span class="modal-symbol" id="modalSymbol">G</span></div><div class="modal-content"><div class="eyebrow" id="modalCategory">GAME DETAILS</div><h2 id="modalTitle">Game title</h2><p id="modalDescription"></p><div class="detail-pills"><span>PC</span><span>Game discovery</span><span>Details subject to confirmation</span></div><div class="modal-note"><b>Official source notice</b><p>Use the publisher's or an authorised store's page to check availability, system requirements, pricing and download options. Nexora does not host game files.</p></div><a class="primary-btn modal-download" id="officialLink" target="_blank" rel="noopener noreferrer">Find official store page <span>↗</span></a></div></article></div>
+  <script src="games.js"></script><script src="app.js"></script>
+</body></html>

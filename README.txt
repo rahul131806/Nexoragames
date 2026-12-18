@@ -1,20 +1,12 @@
 NEXORA GAMES — FRONTEND STARTER
 
-Files:
-- index.html: website structure
-- styles.css: responsive dark gaming design
-- games.js: 64-game catalogue data
-- app.js: search, filters, sorting, featured carousel and game detail modal
+1. Open index.html in a modern browser, or upload the folder contents to static hosting.
+2. The site contains the 65 game titles supplied in the chat, category filters, search, individual game profile pages, cover-art loading from Steam's public CDN where a Steam app ID is known, and generated fallback artwork where an ID is not available.
+3. Official store buttons use Steam search pages so visitors can check the publisher/store listing for the correct game and region. This project intentionally does not wire unverified third-party download mirrors.
+4. OGAds button opens the supplied tracking URL with a unique aff_sub4 session value. This is NOT completion verification. For production unlocks, configure the exact OGAds postback URL in the publisher dashboard and implement a backend endpoint that validates OGAds postback parameters/signature and records conversions server-side. Never unlock based only on the visitor returning to the page.
+5. Before production: verify every title's store listing, confirm image rights/availability, add a privacy policy, terms, cookie notice and contact details, and deploy with HTTPS.
 
-Run locally:
-1. Extract the ZIP.
-2. Open index.html in a modern browser.
-3. For local development, you can also run: python -m http.server 8000
-   then visit http://localhost:8000
+OGAds tracking URL supplied by the site owner:
+https://apptrck.org/cl/i/4owq51
 
-Important:
-- This is a frontend prototype; it does not include a backend, hosting, user accounts or offerwall verification.
-- Game descriptions are short discovery summaries and should be checked against publisher sources before production.
-- The "Find official store page" button opens a Steam search for the selected title. Replace it only with verified publisher/authorized store URLs.
-- No game files are hosted by this project.
-- Do not claim that an offerwall completion has been verified based only on a user returning to the site. A production offerwall flow requires the provider's documented server-side postback and secure backend validation.
+Note: Some titles do not have a mapped Steam app ID in this starter, so they use a designed fallback cover. Replace those with publisher-authorized artwork after confirming the correct official listing.

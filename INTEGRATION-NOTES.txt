@@ -1,0 +1,23 @@
+NEXORA GAMES — revised verification screen preview
+
+Visible verification page:
+- No ad-network brand name is displayed in the UI.
+- Clearly describes the action as sponsored offers.
+- Says two eligible offers are required.
+- Verify Now opens the tracking URL supplied by the site owner.
+- No fake success state is shown.
+- The old “View official game store listing” button has been removed.
+
+IMPORTANT: This is a static frontend preview, not a live offer-verification system.
+It cannot count two completed offers or unlock downloads yet. A secure backend is
+required. The publisher dashboard must provide the official postback specification,
+including the conversion event, sub-ID parameter, signature/secret validation,
+and whether a “two offers” threshold can be measured reliably. Do not guess these
+parameters or unlock based only on a browser redirect/return.
+
+No download destination is wired in this preview. Add only authorized download
+URLs after confirming distribution rights. The supplied third-party mirror links
+are not automatically treated as authorized sources.
+
+Tracking URL supplied:
+https://apptrck.org/cl/i/4owq51
